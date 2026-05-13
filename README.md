@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+- 🔭 I’m currently working on Crypto And Zei Discord Bot Project
+- 🌱 I’m currently learning AI 
+- 📫 How to reach me: Discord : ZTeria#0
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: Lazy Genius ( Self Claim )
+
 <!--
 **ZeiTeria/ZeiTeria** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
